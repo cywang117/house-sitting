@@ -31,7 +31,7 @@ For nighttime feeding:
 ### Food bowls
 
 - Mimi: the high ceramic dish.
-- Pepper: the Surefeed auto feeder, which only opens for her.
+- Pepper: the Surefeed auto feeder, which only opens for her. It's only used for her daily wet meal.
 
 Wash the ceramic bowls before each feeding, and wipe the Surefeed feeder with a wet paper towel between feedings.
 
@@ -39,7 +39,7 @@ Pepper is shy and probably won't come out at mealtimes for the first few days, a
 
 ### Pepper's wet meal
 
-Pepper's Surefeed is by the cat fountain near the patio door.
+Pepper's Surefeed is by the water fountain near the patio door.
 
 ![Pepper's feeding spot](./static/pepper-feeding-spot.jpeg)
 
@@ -66,7 +66,7 @@ Microwave the wet meal + water in the high ceramic dish, covered with the white 
 
 Please rinse the silicone cover after microwaving.
 
-Transfer the food to the silicone Surefeed bowl, then sprinkle with 1/4 satchet of Fortiflora (or just enough to cover the entire meal) and 1 scoop of PlaqueOff powder:
+Transfer the food to the silicone Surefeed bowl, then sprinkle with 1/4 sachet of Fortiflora (or just enough to cover the entire meal) and 1 scoop of PlaqueOff powder:
 
 ![Fortiflora and PlaqueOff on Pepper food](./static/pepper-food-fortiflora-plaqueoff.jpeg)
 
@@ -128,7 +128,7 @@ Medicine dosage for Amlodipine (1.0mL):
 
 Please rinse out the syringe and return to dish rack after each use.
 
-Medicine should be placed in food bowl and topped with Churu, then 1/4 satchet Fortiflora, then some crumbs of Trader Joe's Just Chicken/Salmon for Pets. Note that these are pre-pulverised crumbs from the TJ's cat treats, and are stored separately in a glass jam jar:
+Medicine should be placed in the ceramic dish and topped with Churu, then 1/4 sachet Fortiflora, then some crumbs of Trader Joe's Just Chicken/Salmon for Pets. Note that these are pre-pulverised crumbs from the TJ's cat treats, and are stored separately in a glass jam jar:
 
 ![TJ crumbs location](./static/tj-crumbs.jpeg)
 
@@ -147,13 +147,13 @@ When the bot is full, the blue LED will flash instead of being solid, and the ba
 
 ## Water
 
-Mimi and Pepper sometimes drink from the water fountain in the living room. It should be fine to leave alone for the time that Christina and Michael are traveling.
+Mimi and Pepper sometimes drink from the water fountain near the patio door. It should be fine to leave alone for the time that Christina and Michael are traveling.
 
 ## Snacks
 
 Mimi and Pepper enjoy Churu tube snack and Trader Joe's Just Chicken/Salmon for Cats. These are both located by the microwave.
 
-Please do not to exceed 2 chicken/salmon pieces for Mimi, 4 chicken/salmon pieces for Pepper, and a half tube of Churu per cat per day (aside from the amount Mimi will eat as part of his medicine). The TJ's cat treat crumbs should be set aside for use as topping on Mimi's medicine only, to ensure he takes it.
+Please do not exceed 2 chicken/salmon pieces for Mimi, 4 chicken/salmon pieces for Pepper, and a half tube of Churu per cat per day (aside from the amount Mimi will eat as part of his medicine). The TJ's cat treat crumbs should be set aside for use as topping on Mimi's medicine only, to ensure he takes it.
 
 ## Playtime & quirks
 

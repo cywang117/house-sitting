@@ -128,7 +128,7 @@ Medicine dosage for Amlodipine (1.0mL):
 
 Please rinse out the syringe and return to dish rack after each use.
 
-Medicine should be placed in the ceramic dish and topped with Churu, then 1/4 sachet Fortiflora, then some crumbs of Trader Joe's Just Chicken/Salmon for Pets. Note that these are pre-pulverised crumbs from the TJ's cat treats, and are stored separately in a glass jam jar:
+Medicine should be placed in the ceramic dish and topped with enough Churu to cover the medicine (around 1/3 to 1/2 tube), then 1/4 sachet Fortiflora, then some crumbs of Trader Joe's Just Chicken/Salmon for Pets. Note that these are pre-pulverised crumbs from the TJ's cat treats, and are stored separately in a glass jam jar:
 
 ![TJ crumbs location](./static/tj-crumbs.jpeg)
 

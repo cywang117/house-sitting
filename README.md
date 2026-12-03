@@ -1,5 +1,5 @@
 # House Sitting
-House sitting manual for Christina & Michael ❤️
+House sitting manual for Christina & Michael
 
 Hint: Navigate using the table of contents button:
 ![ToC](./static/toc.png)
@@ -25,12 +25,21 @@ Thank you for agreeing to look after our house and kitties. We see our cats as p
 Mimi and Pepper are fed on a schedule. Two of their meals are automatically dispensed by their feeders at 9AM and 4PM and should not require manual intervention. Their nighttime feeding/medicine dispensing is ideally between 8PM and 11PM.
 
 For nighttime feeding:
-- Pepper eats 5/12 a can of American Journey per meal (you can eyeball it, just slightly less than half a can)
+- Pepper eats 5/12 a can of Weruva Asian Fusion per meal (you can eyeball it, just slightly less than half a can)
 - Mimi does not take a nighttime meal, but needs to take his medicine.
+
+### Food bowls
+
+- Mimi: the high ceramic dish.
+- Pepper: the Surefeed auto feeder, which only opens for her.
+
+Wash the ceramic bowls before each feeding, and wipe the Surefeed feeder with a wet paper towel between feedings.
+
+Pepper is shy and probably won't come out at mealtimes for the first few days, and Mimi likes to steal her food (it's higher protein than his diet allows). The Surefeed keeps her food safe until she's ready to eat.
 
 ### Pepper's wet meal
 
-Pepper's food dish is located by the cat fountain near the patio door. 
+Pepper's Surefeed is by the cat fountain near the patio door.
 
 ![Pepper's feeding spot](./static/pepper-feeding-spot.jpeg)
 
@@ -42,32 +51,36 @@ Fresh containers of wet food are in the pantry in kitchen/dining area.
 
 ![Wet food location in pantry](./static/pepper-wet-food-pantry.jpeg)
 
-Pepper eats 5/12 a can of American Journey per meal, with a dash of water. You can use the plastic spoon in the dish drying rack. Please sure to wash the spoon clean after every use.
+Pepper eats 5/12 a can of Weruva Asian Fusion per meal, with a dash of water. Use the black metal espresso spoon in the dish drying rack, and wash it with the blue dish soap after every use.
 
-![Plastic spoon location](./static/spoon-syringe.jpeg)
+![Espresso spoon location](./static/spoon-syringe.jpeg)
 
 You can eyeball it, just slightly less than half a can. See proportions below:
 
 ![Proportions for Pepper's feeding](./static/pepper-proportions.jpeg)
 
-Microwave the wet meal + water, covered with white silicone cover, for 16 seconds. The white silicone cover is by the sink:
+Microwave the wet meal + water in the high ceramic dish, covered with the white silicone cover, for 18 seconds. The white silicone cover is by the sink:
 
 ![White silicone cover](./static/silicone-cover.jpeg)
 ![Cover on food](./static/cover-on-food.jpeg)
 
 Please rinse the silicone cover after microwaving.
 
-After microwaving, sprinkle Pepper's meal with 1/4 satchet of Fortiflora, or just enough to cover the entire meal:
+Transfer the food to the silicone Surefeed bowl, then sprinkle with 1/4 satchet of Fortiflora (or just enough to cover the entire meal) and 1 scoop of PlaqueOff powder:
 
-![Fortiflora on Pepper food](./static/pepper-food-fortiflora.jpeg)
+![Fortiflora and PlaqueOff on Pepper food](./static/pepper-food-fortiflora-plaqueoff.jpeg)
 
-Fortiflora is stored by the microwave:
+Fortiflora and PlaqueOff are stored by the microwave:
 
-![Fortiflora](./static/fortiflora-location.jpeg)
+![Fortiflora and PlaqueOff location](./static/fortiflora-plaqueoff-location.jpeg)
 
-Pepper eats by the cat water fountain. Mimi has occasionally attempted to steal Pepper's food, so please keep an eye on Pepper while she's eating. Mimi can't have Pepper's food as it's higher protein than his diet allows.
+Return the bowl to the Surefeed. To open it manually, press the biggest button on the back:
 
-Empty food cans may be rinsed clean and placed in the blue recycling bin (by the front door).
+![Surefeed manual open button](./static/surefeed-back.jpeg)
+
+Pepper will eat when she's ready.
+
+Empty food cans and lids may be rinsed clean and placed in the blue recycling bin (by the front door).
 
 ### Dry meals
 
@@ -85,9 +98,13 @@ Press the feed button to dispense some dry food:
 
 ![Food dispense button](./static/dispenser-food.jpeg)
 
+If Mimi's dry feeder chute jams, tilt the whole device forward to slide the food out. Don't put weight on the sensor mat in front.
+
 If either dispenser reports low food levels, additional dry food is stored in the utility closet:
 
 ![Dry food location with labels](./static/dry-food-location.jpeg)
+
+Check that the storage container has the correct cat's name on top before refilling.
 
 Open the top of the dispenser by pressing both latches on the left and right side down and sliding up, and fill with food. This should not be necessary in the time that Christina & Michael are traveling, but here is a video (at timestamp 1:44) detailing how to do so: https://youtu.be/gaOvFO533T0?t=105
 
@@ -111,7 +128,7 @@ Medicine dosage for Amlodipine (1.0mL):
 
 Please rinse out the syringe and return to dish rack after each use.
 
-Medicine should be placed in food bowl and topped with Churu, then 1/4 satchet Fortiflora, then some crumbs of Trader Joe's Just Chicken/Salmon for Pets. Note that these are pre-pulverised crumbs from the TJ's cat treats, and are stored separately in a stainless steel container:
+Medicine should be placed in food bowl and topped with Churu, then 1/4 satchet Fortiflora, then some crumbs of Trader Joe's Just Chicken/Salmon for Pets. Note that these are pre-pulverised crumbs from the TJ's cat treats, and are stored separately in a glass jam jar:
 
 ![TJ crumbs location](./static/tj-crumbs.jpeg)
 
@@ -123,8 +140,6 @@ Please don't microwave the medicine! Proportions after preparing (hard to see me
 
 ![Medicine proportions](./static/medicine-proportions.jpeg)
 
-Keep an eye on Pepper while Mimi is eating medicine. She's generally good about knowing she shouldn't have any, but may try to sneak some. Having Pepper eat her dinner while Mimi is taking his medicine is a good way to keep both cats away from each other's food.
-
 ## Litter box
 Mimi and Pepper use the Litterbot, an automated litterbox. Their Litterbot is located in the gym downstairs. It detects (for the most part) when they've used the bot, and cycles automatically. The light will remain a solid blue while the bot is functional. At nighttime, the bot will enter "sleep mode" and a solid yellow LED will also light up.
 
@@ -132,7 +147,7 @@ When the bot is full, the blue LED will flash instead of being solid, and the ba
 
 ## Water
 
-Mimi and Pepper sometimes drink from the water fountain in the living room. It should be fine to leave alone for the two weeks.
+Mimi and Pepper sometimes drink from the water fountain in the living room. It should be fine to leave alone for the time that Christina and Michael are traveling.
 
 ## Snacks
 
@@ -163,19 +178,22 @@ Allow the spray to penetrate the stain for 15min, then blot dry with paper towel
 
 If an emergency requires that Mimi and Pepper need to leave the house, their pet carriers will be in the downstairs studio closet. Mimi will most likely not be hiding, while Pepper will definitely be hiding. Places to look for her are under the bed upstairs, in the closet upstairs, and under the rug in the spare room adjacent to Michael's office.
 
+### Vet contact
+
+> Dr. Darren Lowe  
+> Alta View Animal Hospital  
+> 690 Showers Dr, Mountain View, CA  
+> 650-948-1021
+
 # Other house things
 
 Please check mail and packages daily and bring them in accordingly.
 
 ## Location of supplies
 
-- Paper towels: by kitchen sink
+- Paper towels: on the kitchen counter
 - Toilet paper: in the upstairs non-master bathroom
 
 ## Misc
 
-- Please keep both Christina and Michael's PCs on, as Christina may remote into her PC to run maintenance on her servers.
-
-- Feel free to use the gym equipment, but please be careful.
-
-- Finally, thanks again~ And anything else I missed, please text ❤️
+- Finally, thanks again! And anything else I missed, please message.
